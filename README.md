@@ -1,6 +1,10 @@
-# 训录
+# 训录 · Xunlu Workout Logger
 
-力量训练记录与渐进超负荷建议。训练中每组只按一次"完成本组"，练完由确定性规则引擎给出每个动作的下次目标，状态下滑时提醒减载。用 uni-app 开发，先做 iOS。
+练完一组，在触屏滚轮上确认重量和次数。训录根据本次训练记录给出下次的负荷目标，并在状态下滑时提醒减载。
+
+移动端界面使用 Vue 3 和 uni-app。训练会话与负荷建议分别由两个 TypeScript 包处理，App 端通过 SQLite 保存训练进度，重开后可以继续记录。
+
+[![CI](https://github.com/huoshanhui1230/xunlu-workout-logger/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/huoshanhui1230/xunlu-workout-logger/actions/workflows/ci.yml)
 
 ## 目录
 
